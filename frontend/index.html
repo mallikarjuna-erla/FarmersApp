@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌾 Farmer App</h1>
+    <p>Your farming companion</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#crops">My Crops</a>
+    <a href="#market">Market</a>
+    <a href="#tasks">Tasks</a>
+</nav>
+
+<main>
+    <section id="home">
+        <h2>Welcome, Farmer!</h2>
+        <p>Manage your farm in one place.</p>
+
+        <div class="cards">
+            <div class="card">
+                <h3>🌱 My Crops</h3>
+                <p id="cropCount">0 Crops</p>
+            </div>
+            <div class="card">
+                <h3>💰 Market</h3>
+                <p>Check crop prices</p>
+            </div>
+            <div class="card">
+                <h3>📋 Farm Tasks</h3>
+                <p>Manage your activities</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="crops">
+        <h2>My Crops</h2>
+
+        <form id="cropForm">
+            <input id="cropName" placeholder="Enter crop name" required>
+            <input id="cropArea" type="number" min="0.1" step="0.1" placeholder="Land area (acres)" required>
+            <button type="submit">Add Crop</button>
+        </form>
+
+        <div id="cropList"></div>
+    </section>
+
+    <section id="market">
+        <h2>Market Prices</h2>
+        <p class="note">
+            Sample prices only. Check your local mandi for current rates.
+        </p>
+        <div id="marketList"></div>
+    </section>
+
+    <section id="tasks">
+        <h2>Farm Tasks</h2>
+        <input id="taskInput" placeholder="Enter farm task">
+        <button id="addTask" type="button">Add Task</button>
+        <ul id="taskList"></ul>
+    </section>
+</main>
+
+<footer>
+    <p>🌾 Farmer App | Made for Farmers</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
